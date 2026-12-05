@@ -1,4 +1,4 @@
-# HTTPS는 무엇을 어떻게 지켜 줄까 (2/4)
+# HTTPS는 무엇을 어떻게 지켜 줄까 (2/5)
 
 [1편](https://velog.io/@jxxnnee/iOS-URLSession-요청은-어떻게-서버까지-갈까)에서 `URLSession` 요청이 DNS 조회, TCP 연결, TLS, HTTP 순서로 서버까지 가는 것을 봤다. 이번 편은 그중 넘어갔던 **TLS**다. HTTPS는 "암호화된 HTTP"라고 알고 있었는데, 정확히 무엇을 어떻게 지켜 주는지 따라가 본다.
 
