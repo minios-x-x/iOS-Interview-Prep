@@ -71,6 +71,7 @@ iOS 개발자 면접 대비를 위해 개념을 정리하고, 가능한 경우 �
 | iOS 네트워크 기초 (2/5) — HTTPS는 무엇을 어떻게 지켜 줄까 | [velog](https://velog.io/@jxxnnee/iOS-HTTPS는-무엇을-어떻게-지켜-줄까) |
 | iOS 네트워크 기초 (3/5) — IPv6 전용 네트워크에서도 내 앱은 동작할까 | [velog](https://velog.io/@jxxnnee/iOS-IPv6-전용-네트워크에서도-내-앱은-동작할까) |
 | iOS 네트워크 기초 (4/5) — Wi-Fi에서만 업로드가 실패한다면: 계층으로 원인 좁히기 | [velog](https://velog.io/@jxxnnee/iOS-Wi-Fi에서만-업로드가-실패한다면-계층으로-원인-좁히기) |
+| iOS 네트워크 기초 (5/5) — 처음부터 끝까지, 요청 하나를 직접 재 보기 | [velog](https://velog.io/@jxxnnee/iOS-처음부터-끝까지-요청-하나를-직접-재-보기) |
 
 ## 🔗 관련 링크
 
